@@ -5,29 +5,55 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="A brief description of your page">
   <title>Your Page Title</title>
-  <link rel="stylesheet" href="styles.css"> <!-- Link to your CSS file -->
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header>
-    <h1>TritonXR</h1>
-  </header>
-  
-  <nav class="navbar">
-    <div class="nav-links">
-      <a href="about.html" class="nav-button">About</a>
-      <a href="people.html" class="nav-button">People</a>
-      <a href="projects.html" class="nav-button">Projects</a>
+    <nav class="member">
+      <div>
+        <a href="about.html" class="nav-button">About</a>
+        <a href="events.html" class="nav-button">Events</a>
+        <a href="projects.html" class="nav-button">Projects</a>
+      </div>
+    </nav>
+    <div class="member">
+    <h1>Meet TritonXR</h1>
+    <p>The team building the future of extended reality at UCSD</p>
     </div>
-  </nav>
+  </header>
 
   <main>
-  
+    <section class="member">
+      <h2>Meet the Board</h2>
+      <div>
+        <!-- Repeat for each member -->
+        <div>
+          <img src="photo.jpg" alt="Photo of Name, Role">
+          <h3>Name</h3>
+          <p>Role</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="member">
+      <h2>Quick Links</h2>
+      <ul>
+        <li><a href="#">View our latest projects</a></li>
+        <li><a href="#">Upcoming events & workshops</a></li>
+        <li><a href="#">Join our Discord community</a></li>
+        <li><a href="#">Contact the board</a></li>
+      </ul>
+    </section>
+
+    <section class="member">
+      <h2>Socials</h2>
+    </section>
   </main>
-  
-  <footer>
+
+  <footer role="contentinfo">
     <p>&copy; 2025 TritonXR. All rights reserved.</p>
   </footer>
 
-  <script src="script.js"></script> 
+  <script src="script.js"></script>
 </body>
 </html>
